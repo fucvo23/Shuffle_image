@@ -21,7 +21,7 @@ Dự án triển khai thuật toán tự động giải quyết bài toán khôi
 
 ---
 
-## 🚀 Nhiệm Vụ Triển Khai
+## Nhiệm Vụ Triển Khai
 
 ###  Khôi phục không có thông tin vị trí ban đầu
 * **Đầu vào:** Chỉ có ảnh bị xáo trộn ngẫu nhiên, hoàn toàn không có gợi ý vị trí của bất kỳ mảnh nào.
